@@ -77,6 +77,7 @@ layout: default
   <div class="tip-box">
     <h2>{{ page.bName }} 창업·입지를 볼 때</h2>
     <p>매장 수는 브랜드의 확장 규모와 지역별 밀집도를 보는 참고 지표입니다. 가맹 조건과 실제 매출은 공정거래위원회 가맹사업정보제공시스템(franchise.ftc.go.kr)의 정보공개서에서 확인하세요.</p>
+    {% assign frs = site.data.franchise.brands[page.bName] %}{% if frs %}<p class="hub-links" style="margin-top:10px;"><a href="https://wooafranchise.wooahouse.com/brand/{{ frs | uri_escape }}/"><b>💰 {{ page.bName }} 가맹비·창업비용 →</b></a> <span style="font-size:.85rem;color:#6B7280;">공정위 정보공개서 기준 창업비용·평균매출</span></p>{% endif %}
     <p class="hub-links" style="margin-top:10px;"><a href="/brand/">브랜드 목록 →</a>{% if page.catUrl %} <a href="{{ page.catUrl }}">전국 {{ page.cat }} 현황 →</a>{% endif %} <a href="/rank/">상권 랭킹 →</a></p>
   </div>
 

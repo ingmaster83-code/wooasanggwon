@@ -91,6 +91,7 @@ layout: default
   <div class="tip-box">
     <h2>업종 현황을 볼 때</h2>
     <p>소상공인시장진흥공단 상권업종 분류 기준이며, 같은 가게도 분류에 따라 다른 업종으로 집계될 수 있습니다. 점포 수는 {{ page.period }} 기준입니다.</p>
+    {% assign fr = site.data.franchise.sml[page.sml] %}{% if fr %}<p class="hub-links" style="margin-top:10px;"><a href="https://wooafranchise.wooahouse.com/industry/{{ fr[0] | uri_escape }}/{{ fr[1] | uri_escape }}/"><b>🏪 {{ fr[1] }} 프랜차이즈 창업비용 비교 →</b></a> <span style="font-size:.85rem;color:#6B7280;">가맹비·보증금·평균매출을 브랜드별로 확인</span></p>{% endif %}
     <p class="hub-links" style="margin-top:10px;"><a href="/biz/">업종 목록 →</a> <a href="/rank/">상권 랭킹 →</a></p>
   </div>
   {% endif %}
